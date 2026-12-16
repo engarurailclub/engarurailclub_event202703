@@ -1,0 +1,37 @@
+.archive-list {
+  width: 95%;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.archive-item {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.archive-item summary {
+  padding: 14px 16px;
+  cursor: pointer;
+  font-weight: bold;
+  list-style-position: inside;
+  background: #eeeeee;
+}
+
+.archive-item[open] summary {
+  border-bottom: 1px solid #ccc;
+}
+
+.archive-content {
+  padding: 14px 16px;
+}
+
+.archive-poster {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 16px auto 0;
+}
