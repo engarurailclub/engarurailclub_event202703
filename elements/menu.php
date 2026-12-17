@@ -1,9 +1,14 @@
 <?php
+//公開時に変更忘れず
+$script_dir = str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME']));
+$is_subpage = basename($script_dir) !== basename(realpath(__DIR__ . '/..'));
+$link_prefix = $is_subpage ? '../' : './';
+
 $menu_list = [
-    ["TOP", "http://localhost/code/engarurailclub/event202603//", "l_top()"],
-    ["車両紹介", "http://localhost/code/engarurailclub/event202603/vehicles/", "l_aboutn()"],
-    ["ジオラマワークショップ", "http://localhost/code/engarurailclub/event202603/workshop/workshop.php", "l_vehicles()"],
-    ["～～～～", "http://localhost/code/engarurailclub/event202603/00remake/member", "l_member()"]
+    ["TOP", $link_prefix . "index.php", "l_top()"],
+    ["車両紹介（準備中）", "", "l_aboutn()"],
+    ["ジオラマワークショップ（準備中）", "", "l_vehicles()"],
+    ["アーカイブ", $link_prefix . "archive/index.php", "l_archive()"]
 ];
 
 if (count($menu_list) == 4) {
@@ -38,7 +43,7 @@ if (count($menu_list) == 4) {
 
         function ' . $menu_list[3][2] . ' {
             //alert("' . $menu_list[3][0] . '");
-            //window.location.href = "' . $menu_list[3][1] . '";
+            window.location.href = "' . $menu_list[3][1] . '";
         }
     ';
 } else if (count($menu_list) == 6) {
