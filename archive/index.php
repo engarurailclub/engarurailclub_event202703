@@ -1,6 +1,9 @@
 <?php
 session_start();
 
+include("../db/vehicles_connect.php");
+
+
 $jump = "";
 // session_start();
 if (!isset($_SESSION["save"])) {
