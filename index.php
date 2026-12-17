@@ -52,7 +52,7 @@ if ($_SESSION["size_turn"] == 1) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>鉄道模型で遊ぼう2026</title>
+    <title>鉄道模型で遊ぼう2027</title>
     <style>
         <?= $css ?>
     </style>
