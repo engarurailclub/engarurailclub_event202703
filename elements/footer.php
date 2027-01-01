@@ -4,7 +4,7 @@ if ($_SESSION["windowsize"] >= 500) {
   $footer = '
     <div style="height: 10px"></div>
     <footer>
-        <div style="font-size: 20px;">鉄道模型で遊ぼう2026</div>
+        <div style="font-size: 20px;">鉄道模型で遊ぼう2027</div>
         <div>
             <div><strong>主催</strong></div>
             <div><a href="https://x.com/engarumrhall">遠軽鉄道趣味の会</a></div>
@@ -25,7 +25,7 @@ if ($_SESSION["windowsize"] >= 500) {
   $footer = '
     <div style="height: 10px"></div>
     <footer>
-        <div style="font-size: 20px;">鉄道模型で遊ぼう2026</div>
+        <div style="font-size: 20px;">鉄道模型で遊ぼう2027</div>
         <div>
             <div><strong>主催</strong></div>
             <div><a href="https://x.com/engarumrhall">遠軽鉄道趣味の会</a></div>
