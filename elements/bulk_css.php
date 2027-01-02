@@ -1,15 +1,97 @@
 <?php
 //共通部CSS
 $css = '
+:root {
+  --cosmos: #e75480;
+  --fuji: #8b7bb8;
+  --ezoyamazakura: #f2c4ce;
+}
+
+body {
+  color: #21152f;
+  background: var(--ezoyamazakura);
+}
+
+html {
+  background: var(--ezoyamazakura);
+}
+
 header {
   align-items: center;
   padding: 0 20px;
-  background: #fac344;
+  color: #fff;
+  background: var(--cosmos);
 }
 
 .header1 {
   display: flex;
   justify-content: space-between;
+}
+
+.header1 .x-link {
+  color: #fff;
+}
+
+.place_text {
+  color: #000;
+}
+
+.place_text .title {
+  color: #21152f;
+}
+
+h1,
+h2,
+h3,
+.title,
+.info_title,
+.layout_title,
+.ws_title,
+.archive-title {
+  color: var(--cosmos);
+}
+
+.scroll {
+  background: #fff;
+}
+
+.scroll_content:not(:last-child) {
+  border-bottom-color: var(--fuji);
+}
+
+.menub {
+  background: var(--ezoyamazakura);
+}
+
+.menu1,
+.menu2 {
+  gap: 2px;
+}
+
+.menu1 + .menu2 {
+  margin-top: 2px;
+}
+
+.t_menu,
+button {
+  background: var(--fuji);
+  border: 1px solid var(--fuji);
+  cursor: pointer;
+}
+
+.t_menu {
+  color: #fff;
+  border-color: var(--ezoyamazakura);
+}
+
+button {
+  color: #21152f;
+}
+
+footer {
+  color: #21152f;
+  background: var(--fuji);
+  border-top: 3px solid var(--fuji);
 }
 ';
 if ($_SESSION["windowsize"] > 500) {

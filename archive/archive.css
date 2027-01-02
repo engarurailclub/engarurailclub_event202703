@@ -5,7 +5,7 @@
 }
 
 .archive-item {
-  border: 1px solid #ccc;
+  border: 1px solid var(--fuji);
   border-radius: 8px;
   margin-bottom: 10px;
   background: #fff;
@@ -17,11 +17,11 @@
   cursor: pointer;
   font-weight: bold;
   list-style-position: inside;
-  background: #eeeeee;
+  background: #fff;
 }
 
 .archive-item[open] summary {
-  border-bottom: 1px solid #ccc;
+  border-bottom: 1px solid var(--fuji);
 }
 
 .archive-content {
